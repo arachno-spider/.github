@@ -8,10 +8,11 @@
 | 仓库 | 目标 | 技术栈 | 状态 |
 | --- | --- | --- | --- |
 | [UserAgent](https://github.com/arachno-spider/UserAgent) | User-Agent 抓取 | Scrapy | 维护中 |
-| [crawler-china-mainland-universities](https://github.com/arachno-spider/crawler-china-mainland-universities) | 学信网 · 中国大陆高校列表（JSON） | Node.js + cheerio | 可用（2021 数据） |
+| [proxy-pool](https://github.com/arachno-spider/proxy-pool) | 代理 IP 池服务（抓取/校验/评分/API） | FastAPI + httpx + SQLite | 维护中 |
+| [crawler-china-mainland-universities](https://github.com/arachno-spider/crawler-china-mainland-universities) | 学信网 · 中国大陆高校列表（JSON） | Node 20 + cheerio | 可用（v3.0.0，站点有瑞数防护，需 `--browser`） |
 | [jd_spider](https://github.com/arachno-spider/jd_spider) | 京东商品 / 评论（分布式） | Scrapy + scrapy-redis + MongoDB | 归档参考（2019 停更） |
 | [job_search](https://github.com/arachno-spider/job_search) | 拉勾 / 腾讯招聘采集 + 就业搜索 demo | Scrapy + scrapy-redis + MongoDB | 归档参考 |
-| [ipagency](https://github.com/arachno-spider/ipagency) | 代理 IP 池（西刺 / goubanjia / ip66 / mimvp） | Scrapy + MongoDB | 归档参考 |
+| [ipagency](https://github.com/arachno-spider/ipagency) | 代理 IP 池（旧实现） | Scrapy + MongoDB | 已由 proxy-pool 取代 |
 | [douban](https://github.com/arachno-spider/douban) | 豆瓣电影 / 图书 | Scrapy | 归档参考 |
 | [doubanbook](https://github.com/arachno-spider/doubanbook) | 豆瓣图书 Top250 | Scrapy | 归档参考 |
 | [doubantest](https://github.com/arachno-spider/doubantest) | 第一个豆瓣爬虫 demo | Scrapy | 归档参考 |
