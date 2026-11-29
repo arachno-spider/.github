@@ -22,7 +22,6 @@
 | [UGC-profile-identify](https://github.com/arachno-spider/UGC-profile-identify) | Twitter / YouTube / Facebook | Scrapy 1.4 | 2016，研究性质 |
 | [spider-Scrapy](https://github.com/arachno-spider/spider-Scrapy) | Scrapy 练习合集 | Scrapy 1.4 + MySQL | 已归档并拆分为独立仓库 |
 | [ipagency](https://github.com/arachno-spider/ipagency) | 代理 IP 池（旧实现） | Scrapy 1.4 + MongoDB | 已归档，由 `proxy-pool` 取代 |
-| [doubantest](https://github.com/arachno-spider/doubantest) | 第一个豆瓣爬虫 demo | Scrapy 1.4 | 待删除 |
 
 ## 更名 / 合并记录
 
